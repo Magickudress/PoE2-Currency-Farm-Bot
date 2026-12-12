@@ -1,8 +1,8 @@
-# PoE2 Currency Farm Bot
+# Path of Exile 2 Currency Farm Bot
 
 Download: soon
 
-Semi AFK currency bot for PoE2: repeats a single map layout and picks currency.
+Semi AFK currency bot for Path of Exile 2: repeats a single map layout and picks currency.
 
 ## Loop
 
